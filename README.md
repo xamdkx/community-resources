@@ -27,6 +27,28 @@ Community suggested resources for development on Monad.
 [Awesome Telegram Mini Apps](https://github.com/telegram-mini-apps-dev/awesome-telegram-mini-apps)\
 [Debug Mode for Telegram Mini Apps](https://docs.ton.org/develop/dapps/telegram-apps/testing-apps#debug-mode-for-mini-apps)
 
+### DeFi & Trading Development
+[Uniswap V3 Development Book](https://uniswapv3book.com/) - Deep dive into concentrated liquidity AMM mechanics\
+[DeFi Developer Roadmap](https://github.com/OffcierCia/DeFi-Developer-Road-Map) - Curated list of DeFi development resources\
+[Damn Vulnerable DeFi](https://www.damnvulnerabledefi.xyz/) - Learn DeFi security through CTF challenges\
+[Flashbots Documentation](https://docs.flashbots.net/) - MEV protection and searcher strategies\
+[OpenZeppelin Contracts](https://docs.openzeppelin.com/contracts/) - Battle-tested ERC20/ERC721/governance implementations\
+[Foundry Book - DeFi Testing](https://book.getfoundry.sh/forge/fork-testing) - Fork testing for DeFi protocol development
+
+### Data, Indexing & Analytics
+[The Graph Protocol](https://thegraph.com/docs/) - Subgraph indexing for querying blockchain data\
+[Dune Analytics](https://docs.dune.com/) - SQL-based blockchain analytics\
+[Ponder](https://ponder.sh/docs/getting-started/new-project) - Modern indexing framework for EVM chains\
+[Viem](https://viem.sh/) - TypeScript interface for EVM interaction (lighter alternative to ethers.js)\
+[Wagmi](https://wagmi.sh/) - React hooks for Ethereum
+
+### Security & Auditing
+[Solidity Security Blog](https://github.com/sigp/solidity-security-blog) - Common vulnerability patterns\
+[SWC Registry](https://swcregistry.io/) - Smart Contract Weakness Classification\
+[Slither](https://github.com/crytic/slither) - Solidity static analysis framework\
+[Echidna](https://github.com/crytic/echidna) - Ethereum smart contract fuzzer\
+[Foundry Invariant Testing](https://book.getfoundry.sh/forge/invariant-testing) - Property-based testing for smart contracts
+
 ### EVM Blinks/Actions
 [ETH Blinks](https://github.com/Scannty/eth-blinks)
 
